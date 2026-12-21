@@ -1,69 +1,68 @@
 <div align="center">
 
 <a href="https://www.vyrabot.xyz">
-  <img src="https://www.vyrabot.xyz/assets/vyra-github-banner.svg" alt="Vyra Bot — بوت فيرا لتويتش" width="100%" />
+  <img src="https://www.vyrabot.xyz/assets/vyra-github-banner.svg" alt="Vyra Bot" width="100%" />
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Readex+Pro&weight=700&size=22&duration=2800&pause=900&color=D8BC82&center=true&vCenter=true&width=700&lines=Vyra+Bot+%E2%80%94+%D8%A8%D9%88%D8%AA+%D9%81%D9%8A%D8%B1%D8%A7+%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84+%D9%84%D8%AA%D9%88%D9%8A%D8%AA%D8%B4;20%2B+Chat+Games+%E2%80%A2+XP+%26+Watch+Streaks;AutoMod+%E2%80%A2+AutoDJ+%E2%80%A2+Subathon+%E2%80%A2+OBS+Overlays;Mobile+PWA+%2B+Live+Push+Notifications" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&duration=2800&pause=900&color=D8BC82&center=true&vCenter=true&width=680&lines=Vyra+Bot+%7C+Twitch+Bot+%26+Streamer+Dashboard;Custom+Commands+%26+20%2B+Chat+Games;Subathon+Timer+%26+AutoDJ+Song+Requests;OBS+Overlays+%26+Mobile+Push+Notifications" alt="Vyra Bot Features" />
 
 <br/>
 
 [![Website](https://img.shields.io/badge/Website-vyrabot.xyz-D8BC82?style=for-the-badge&logo=googlechrome&logoColor=0B1F14)](https://www.vyrabot.xyz)
-[![Mobile App](https://img.shields.io/badge/Mobile_PWA-m.vyrabot.xyz-6EC4A3?style=for-the-badge&logo=apple&logoColor=0B1F14)](https://m.vyrabot.xyz)
-[![Platform](https://img.shields.io/badge/Twitch-Bot_%26_Extension-24543F?style=for-the-badge&logo=twitch&logoColor=F3EEE2)](https://www.vyrabot.xyz)
-[![Price](https://img.shields.io/badge/Price-Free_Forever-14301F?style=for-the-badge)](https://www.vyrabot.xyz)
+[![Mobile App](https://img.shields.io/badge/Mobile-m.vyrabot.xyz-6EC4A3?style=for-the-badge&logo=apple&logoColor=0B1F14)](https://m.vyrabot.xyz)
+[![Twitch](https://img.shields.io/badge/Twitch-Bot_%26_Panel_Extension-24543F?style=for-the-badge&logo=twitch&logoColor=F3EEE2)](https://www.vyrabot.xyz)
 
 </div>
 
 ---
 
-## ✨ ما هو بوت فيرا؟ | What is Vyra Bot?
+## Overview
 
-**Vyra Bot (بوت فيرا)** هو بوت تويتش سحابي ولوحة تحكم عربية وإنجليزية متكاملة للبثاثين — يشتغل بضغطة زر عبر تسجيل الدخول بحساب Twitch بدون تحميل أي برامج أو استضافة.
+**Vyra Bot** is a cloud-hosted Twitch bot and streamer dashboard with native Arabic and English support. Connect your channel with Twitch OAuth and manage commands, chat games, AutoMod, song requests, Subathon timers, Discord alerts, and OBS overlays directly from the browser.
 
 ---
 
-## 🚀 المميزات الأساسية | Core Features
+## Features
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ الأوامر والعدّادات الذكية</h3>
+      <h3><img src="https://www.vyrabot.xyz/assets/ico-cmd.svg" width="18" height="18" align="absmiddle" /> &nbsp;Commands &amp; Counters</h3>
       <ul>
-        <li>أوامر مخصصة غير محدودة مع متغيرات ديناميكية</li>
-        <li>اكتشاف وتعديل عدادات <code>{count}</code> من الشات والموقع</li>
-        <li>استيراد أوامر ومؤقتات <b>Nightbot</b> بضغطة زر</li>
-        <li>أمر <code>!تثبيت</code> لأول رسالة في البث مع استثناءات تلقائية</li>
+        <li>Unlimited custom commands with dynamic variables</li>
+        <li>Live <code>{count}</code> counters editable from chat and dashboard</li>
+        <li>One-click import for Nightbot commands and timers</li>
+        <li>First-message pin command with automatic bot exemptions</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🎮 أكثر من 20 لعبة شات ونظام XP</h3>
+      <h3><img src="https://www.vyrabot.xyz/assets/ico-games.svg" width="18" height="18" align="absmiddle" /> &nbsp;Chat Games &amp; Loyalty</h3>
       <ul>
-        <li>ألغاز، سرعة الكيبورد، ألغاز الإيموجي، ترجمة، وفكك</li>
-        <li>مكافأة يومية <code>!مكافأتي</code> كل 24 ساعة بنقاط مضاعفة للمشتركين</li>
-        <li>نظام مستويات <b>XP</b>، ساعات المشاهدة، وستريك الحضور</li>
-        <li>إضافة لوحة متصدرين رسمية لتويتش (<b>Vyra Leaderboard</b>)</li>
+        <li>20+ chat games including trivia, typing speed, and emoji puzzles</li>
+        <li>Daily 24-hour reward command with subscriber bonus XP</li>
+        <li>XP leveling system, watch time tracking, and stream streaks</li>
+        <li>Dedicated Twitch Panel Extension (Vyra Leaderboard)</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⏳ الساباثون وطلبات الأغاني</h3>
+      <h3><img src="https://www.vyrabot.xyz/assets/ico-timer.svg" width="18" height="18" align="absmiddle" /> &nbsp;Subathon &amp; AutoDJ</h3>
       <ul>
-        <li>مؤقت <b>Subathon</b> حي بزيادة تصاعدية سلسة في OBS</li>
-        <li>إضافة وقت تلقائية للاشتراكات، القفت سب، البتسات، الفولو، والدعم</li>
-        <li>نظام <b>AutoDJ</b> (<code>!sr</code>) مع مشغل يوتيوب وأوفرلاي خاص</li>
+        <li>Smooth count-up Subathon timer overlay for OBS</li>
+        <li>Automatic time additions for subs, gifts, bits, follows, and tips</li>
+        <li>YouTube song requests (<code>!sr</code>) with queue and OBS overlay</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ الحماية، الأوفرلايز، والديسكورد</h3>
+      <h3><img src="https://www.vyrabot.xyz/assets/ico-shield.svg" width="18" height="18" align="absmiddle" /> &nbsp;Moderation, Overlays &amp; Mobile</h3>
       <ul>
-        <li>حماية ذكية <b>AutoMod</b> ضد الروابط والسبام والكلمات المحظورة</li>
-        <li>أوفرلايز OBS للشات، التنبيهات، الكليبات <code>!so</code>، ومواقيت الصلاة</li>
-        <li>ربط <b>Discord</b> لملخص البث، الكليبات، والتنبيهات</li>
-        <li>نسخة جوال مستقلة <a href="https://m.vyrabot.xyz">m.vyrabot.xyz</a> مع إشعارات فورية</li>
+        <li>AutoMod protection for links, spam, caps, and blocked words</li>
+        <li>OBS overlays for chat, alerts, shoutout clips, and prayer times</li>
+        <li>Discord webhook embeds for stream start, clips, and recaps</li>
+        <li>Dedicated mobile interface at <a href="https://m.vyrabot.xyz">m.vyrabot.xyz</a> with Web Push alerts</li>
       </ul>
     </td>
   </tr>
@@ -71,29 +70,32 @@
 
 ---
 
-<details>
-<summary><b>📱 كيف أبدأ خلال 30 ثانية؟ | Quick Start Guide</b></summary>
+<div dir="rtl" align="right">
 
-1. افتح الموقع الرسمي: **[https://www.vyrabot.xyz](https://www.vyrabot.xyz)**
-2. اضغط **تسجيل الدخول عبر Twitch**
-3. امنح البوت صلاحية مشرف في شات قناتك: `/mod vyra_bot` (أو حساب البوت المخصص)
-4. خصص الأوامر والألعاب والأوفرلايز من لوحة التحكم مباشرة!
+## نبذة عن بوت فيرا (Vyra Bot)
 
-</details>
+**بوت فيرا** هو بوت تويتش سحابي ولوحة تحكم مجانية لإدارة البثوث باللغة العربية والإنجليزية، يربط قناتك مباشرة دون الحاجة لتحميل برامج أو استضافة خارجية.
 
-<details>
-<summary><b>🔗 الروابط الرسمية | Official Links</b></summary>
+- **الأوامر والعدّادات:** إنشاء أوامر مخصصة، دعم العدادات، واستيراد أوامر نايت بوت.
+- **ألعاب الشات والنقاط:** أكثر من عشرين لعبة تفاعلية مع نظام مستويات وساعات مشاهدة وستريك حضور.
+- **الساباثون وطلبات الأغاني:** مؤقت ساباثون مباشر ونظام طلبات أغاني يوتيوب.
+- **الحماية والأوفرلايز:** حماية تلقائية للشات، أوفرلايز للبث، ربط ديسكورد، ونسخة جوال مع إشعارات فورية.
 
-- 🌐 **الموقع الرئيسي:** https://www.vyrabot.xyz
-- 📱 **نسخة الجوال (PWA):** https://m.vyrabot.xyz
-- 🏆 **توب الستريمرز:** https://www.vyrabot.xyz/top-streamers
-- 📜 **شروط الاستخدام:** https://www.vyrabot.xyz/terms
-- 🔒 **سياسة الخصوصية:** https://www.vyrabot.xyz/privacy
-
-</details>
+</div>
 
 ---
 
-<div align="center">
-  <sub>Built with 💚 for Twitch Creators • <a href="https://www.vyrabot.xyz">vyrabot.xyz</a></sub>
-</div>
+<details>
+<summary><b>Quick Start &amp; Links</b></summary>
+
+1. Open **[https://www.vyrabot.xyz](https://www.vyrabot.xyz)** and sign in with Twitch.
+2. Add the bot as a moderator in your channel chat.
+3. Configure your commands, games, and OBS overlays from the dashboard.
+
+- Website: https://www.vyrabot.xyz
+- Mobile PWA: https://m.vyrabot.xyz
+- Top Streamers: https://www.vyrabot.xyz/top-streamers
+- Terms of Service: https://www.vyrabot.xyz/terms
+- Privacy Policy: https://www.vyrabot.xyz/privacy
+
+</details>
