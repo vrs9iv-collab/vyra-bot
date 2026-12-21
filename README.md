@@ -18,13 +18,68 @@
 
 ---
 
-## Overview
+<div dir="rtl" align="right">
 
-**Vyra Bot** is a cloud-hosted Twitch bot and streamer dashboard with native Arabic and English support. Connect your channel with Twitch OAuth and manage commands, chat games, AutoMod, song requests, Subathon timers, Discord alerts, and OBS overlays directly from the browser.
+## نبذة عن بوت فيرا
+
+**بوت فيرا** هو بوت تويتش سحابي ولوحة تحكم مجانية لإدارة البثوث باللغتين العربية والإنجليزية، يربط قناتك مباشرة دون الحاجة لتحميل أي برامج أو استضافة خارجية.
+
+## المميزات بالتفصيل
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://www.vyrabot.xyz/assets/ico-cmd.svg" width="18" height="18" align="absmiddle" /> &nbsp;الأوامر والعدّادات والمؤقتات</h3>
+      <ul>
+        <li>إنشاء عدد غير محدود من الأوامر المخصصة مع متغيرات تفاعلية.</li>
+        <li>كشف تلقائي لأوامر العدادات مع إمكانية زيادة أو تعديل الرقم من الشات والموقع.</li>
+        <li>استيراد جميع أوامر ومؤقتات نايت بوت بضغطة زر واحدة.</li>
+        <li>مؤقتات تلقائية ترسل رسائل مجدولة في الشات حسب الوقت وعدد الرسائل.</li>
+        <li>أمر تثبيت أول رسالة في البث مع استثناء تلقائي للبوتات والبثاث.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://www.vyrabot.xyz/assets/ico-games.svg" width="18" height="18" align="absmiddle" /> &nbsp;ألعاب الشات ونظام النقاط</h3>
+      <ul>
+        <li>أكثر من عشرين لعبة شات مثل الألغاز، سرعة الكتابة، وألغاز الإيموجي.</li>
+        <li>مكافأة يومية كل أربع وعشرين ساعة مع نقاط مضاعفة للمشتركين.</li>
+        <li>نظام مستويات ونقاط خبرة، تتبع ساعات المشاهدة، وستريك الحضور.</li>
+        <li>تحدي المتصدرين عبر إضافة لوحة المتصدرين المباشرة داخل قناة تويتش.</li>
+        <li>إمكانية مشاركة رابط صفحة الأوامر والمتصدرين للجمهور.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://www.vyrabot.xyz/assets/ico-timer.svg" width="18" height="18" align="absmiddle" /> &nbsp;نظام الساباثون وطلبات الأغاني</h3>
+      <ul>
+        <li>مؤقت ساباثون مباشر بزيادة تصاعدية سلسة للعرض على شاشة البث.</li>
+        <li>إضافة وقت تلقائية عند الاشتراكات، الإهداءات، البتسات، المتابعة، والدعم المالي.</li>
+        <li>أمر تلقائي لعرض أسعار إضافة الوقت المحددة في الساباثون.</li>
+        <li>نظام طلبات أغاني يوتيوب من الشات مع طابور تحكم ومشغل مدمج.</li>
+        <li>قائمة احتياطية تعمل تلقائياً عند فراغ طابور الطلبات.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://www.vyrabot.xyz/assets/ico-shield.svg" width="18" height="18" align="absmiddle" /> &nbsp;الحماية، الأوفرلايز، والجوال</h3>
+      <ul>
+        <li>نظام حماية تلقائي لمنع الروابط، السبام، التكرار، والكلمات المحظورة.</li>
+        <li>أوفرلايز مخصصة لبثوث الشات، التنبيهات، كليبات الترحيب، ومواقيت الصلاة.</li>
+        <li>ربط ديسكورد لإرسال إشعارات فتح البث، الملخصات، الكليبات، والدعم المالي.</li>
+        <li>نسخة جوال مستقلة مع إمكانية التثبيت كتطبيق وإرسال إشعارات فورية.</li>
+        <li>تحكم كامل بالصلاحيات للمشرفين المعتمدين لإدارة الأوامر والألعاب والمؤقتات.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ---
 
-## Features
+## English Overview
+
+**Vyra Bot** is a cloud-hosted Twitch bot and streamer dashboard with native Arabic and English support. Connect your channel with Twitch OAuth and manage commands, chat games, AutoMod, song requests, Subathon timers, Discord alerts, and OBS overlays directly from the browser.
 
 <table>
   <tr>
@@ -67,21 +122,6 @@
     </td>
   </tr>
 </table>
-
----
-
-<div dir="rtl" align="right">
-
-## نبذة عن بوت فيرا (Vyra Bot)
-
-**بوت فيرا** هو بوت تويتش سحابي ولوحة تحكم مجانية لإدارة البثوث باللغة العربية والإنجليزية، يربط قناتك مباشرة دون الحاجة لتحميل برامج أو استضافة خارجية.
-
-- **الأوامر والعدّادات:** إنشاء أوامر مخصصة، دعم العدادات، واستيراد أوامر نايت بوت.
-- **ألعاب الشات والنقاط:** أكثر من عشرين لعبة تفاعلية مع نظام مستويات وساعات مشاهدة وستريك حضور.
-- **الساباثون وطلبات الأغاني:** مؤقت ساباثون مباشر ونظام طلبات أغاني يوتيوب.
-- **الحماية والأوفرلايز:** حماية تلقائية للشات، أوفرلايز للبث، ربط ديسكورد، ونسخة جوال مع إشعارات فورية.
-
-</div>
 
 ---
 
